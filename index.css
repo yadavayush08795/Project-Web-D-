@@ -1,0 +1,63 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+ html {
+    width: 100%;
+} 
+
+ body {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    overflow-x: hidden;
+} 
+
+ .website {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+} 
+
+  .page-section {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    display: block;
+    overflow: hidden;
+}  
+
+ .page-section img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border: none;
+    margin: 0;
+    padding: 0;
+}  
+
+ @media screen and (max-width: 768px) {
+
+    .website {
+        width: 100%;
+    }
+
+    .page-section {
+        width: 100%;
+    }
+
+    .page-section img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+}
+ 
